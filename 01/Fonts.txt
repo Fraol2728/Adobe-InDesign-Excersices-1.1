@@ -1,0 +1,13 @@
+Fonts used in this design:
+
+Font: Bebas Neue
+Author: Fontfabric
+Url: http://www.fontsquirrel.com/fonts/bebas-neue
+
+Font: Playfair Display
+Author: Claus Eggers Sørensen
+Url: http://www.fontsquirrel.com/fonts/playfair-display
+
+Font: Ubuntu
+Author: Dalton Maag Ltd
+Url: http://www.fontsquirrel.com/fonts/ubuntu
